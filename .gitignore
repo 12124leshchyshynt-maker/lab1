@@ -1,0 +1,12 @@
+# Xcode
+build/
+DerivedData/
+*.xcworkspace/
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.xcarchive/
+*.xcresult/
+
+# macOS
+.DS_Store
